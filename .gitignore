@@ -1,0 +1,32 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Distribution
+.dist/
+dist/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables / secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+Zoloblob-1.0/Zoloblob-1.0/
+logs/
+.pytest_cache/
+datasets/*.parquet
+models/*.pkl
+Zoloblob-1.0/
+logs/
+.pytest_cache/
+datasets/*.parquet
+models/*.pkl
